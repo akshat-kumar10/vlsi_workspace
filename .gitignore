@@ -1,0 +1,7 @@
+# Ignore build directories and compiled RISC-V files
+build/
+*.o
+*.elf
+*.bin
+*.hex
+*.out

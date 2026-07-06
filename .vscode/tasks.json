@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Verilog Simulation",
+      "type": "shell",
+      "command": "iverilog -o sim.vvp src/*.v tb/*.v && vvp sim.vvp && gtkwave waveform.vcd",
+      "options": {
+        "cwd": "${workspaceFolder}/riscv",
+        "shell": {
+          "executable": "cmd.exe",
+          "args": [
+            "/d", "/c"
+          ]
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "new"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
