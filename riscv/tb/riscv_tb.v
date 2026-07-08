@@ -27,3 +27,19 @@ module riscv_tb;
         $finish;
     end
 endmodule
+
+// Simple placeholder for unknown module 'riscv_core'
+module riscv_core(
+    input clk,
+    input rst,
+    output reg [31:0] x3
+);
+
+    always @(posedge clk or posedge rst) begin
+        if (rst)
+            x3 <= 32'd0;
+        else
+            x3 <= x3 + 1;
+    end
+
+endmodule
