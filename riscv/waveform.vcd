@@ -1,5 +1,5 @@
 $date
-	Mon Jul 06 21:11:33 2026
+	Wed Jul 08 20:46:19 2026
 $end
 $version
 	Icarus Verilog
@@ -8,64 +8,314 @@ $timescale
 	1ps
 $end
 $scope module riscv_tb $end
-$var reg 1 ! clk $end
-$var reg 1 " rst $end
+$var wire 32 ! x3 [31:0] $end
+$var reg 1 " clk $end
+$var reg 1 # rst $end
+$scope module dut $end
+$var wire 1 " clk $end
+$var wire 32 $ instr [31:0] $end
+$var wire 1 # rst $end
+$var wire 32 % x3 [31:0] $end
+$var wire 5 & rs2_addr [4:0] $end
+$var wire 5 ' rs1_addr [4:0] $end
+$var wire 5 ( rd_addr [4:0] $end
+$var wire 7 ) opcode [6:0] $end
+$var wire 32 * imm_s [31:0] $end
+$var wire 32 + imm_j [31:0] $end
+$var wire 32 , imm_i [31:0] $end
+$var wire 32 - imm_b [31:0] $end
+$var wire 7 . funct7 [6:0] $end
+$var wire 3 / funct3 [2:0] $end
+$var parameter 32 0 RESET_PC $end
+$var reg 32 1 alu_result [31:0] $end
+$var reg 32 2 alu_src_a [31:0] $end
+$var reg 32 3 alu_src_b [31:0] $end
+$var reg 1 4 branch_taken $end
+$var reg 2 5 decoded_alu_op [1:0] $end
+$var reg 1 6 decoded_branch $end
+$var reg 3 7 decoded_funct3 [2:0] $end
+$var reg 32 8 decoded_imm [31:0] $end
+$var reg 1 9 decoded_jump $end
+$var reg 1 : decoded_mem_read $end
+$var reg 1 ; decoded_mem_write $end
+$var reg 7 < decoded_opcode [6:0] $end
+$var reg 5 = decoded_rd [4:0] $end
+$var reg 1 > decoded_reg_write $end
+$var reg 32 ? ex_mem_alu_out [31:0] $end
+$var reg 1 @ ex_mem_mem_read $end
+$var reg 1 A ex_mem_mem_write $end
+$var reg 5 B ex_mem_rd [4:0] $end
+$var reg 1 C ex_mem_reg_write $end
+$var reg 32 D ex_mem_rs2_data [31:0] $end
+$var reg 2 E id_ex_alu_op [1:0] $end
+$var reg 1 F id_ex_branch $end
+$var reg 3 G id_ex_funct3 [2:0] $end
+$var reg 32 H id_ex_imm [31:0] $end
+$var reg 1 I id_ex_jump $end
+$var reg 1 J id_ex_mem_read $end
+$var reg 1 K id_ex_mem_write $end
+$var reg 7 L id_ex_opcode [6:0] $end
+$var reg 32 M id_ex_pc [31:0] $end
+$var reg 5 N id_ex_rd [4:0] $end
+$var reg 1 O id_ex_reg_write $end
+$var reg 32 P id_ex_rs1_data [31:0] $end
+$var reg 32 Q id_ex_rs2_data [31:0] $end
+$var reg 32 R if_id_instr [31:0] $end
+$var reg 32 S if_id_pc [31:0] $end
+$var reg 32 T mem_wb_alu_out [31:0] $end
+$var reg 32 U mem_wb_mem_data [31:0] $end
+$var reg 1 V mem_wb_mem_read $end
+$var reg 5 W mem_wb_rd [4:0] $end
+$var reg 1 X mem_wb_reg_write $end
+$var reg 32 Y next_pc [31:0] $end
+$var reg 32 Z pc [31:0] $end
+$var reg 32 [ rs1_data [31:0] $end
+$var reg 32 \ rs2_data [31:0] $end
+$var integer 32 ] i [31:0] $end
+$upscope $end
 $upscope $end
 $enddefinitions $end
 $comment Show the parameter values. $end
 $dumpall
+b0 0
 $end
 #0
 $dumpvars
-1"
-0!
+b10000000000 ]
+b0 \
+b0 [
+b0 Z
+b100 Y
+0X
+b0 W
+0V
+b0 U
+b0 T
+b0 S
+b10011 R
+b0 Q
+b0 P
+0O
+b0 N
+b0 M
+b0 L
+0K
+0J
+0I
+b0 H
+b0 G
+0F
+b0 E
+b0 D
+0C
+b0 B
+0A
+0@
+b0 ?
+1>
+b0 =
+b10011 <
+0;
+0:
+09
+b0 8
+b0 7
+06
+b1 5
+04
+b0 3
+b0 2
+b0 1
+b0 /
+b0 .
+b0 -
+b0 ,
+b0 +
+b0 *
+b10011 )
+b0 (
+b0 '
+b0 &
+b0 %
+b10011 $
+1#
+0"
+b0 !
 $end
 #5000
-1!
+1"
 #10000
-0!
-#15000
-1!
-#20000
-0!
 0"
+#15000
+1"
+#20000
+0"
+0#
 #25000
-1!
+b1 8
+b1 =
+1>
+b1 5
+b1 &
+b1 (
+b1 ,
+b1 *
+b100000000000 -
+b100000000000 +
+b1000 Y
+b100 Z
+b100000000000010010011 $
+b100000000000010010011 R
+1O
+b1 E
+b10011 L
+1"
 #30000
-0!
+0"
 #35000
-1!
+b10 =
+1>
+b1 5
+b10 8
+b10 &
+b10 (
+b10 ,
+b10 *
+b10 -
+b10 +
+b1100 Y
+b1 1
+b1 3
+b1000 Z
+b1000000000000100010011 $
+b1000000000000100010011 R
+b100 S
+b1 N
+b1 H
+1C
+1"
 #40000
-0!
+0"
 #45000
-1!
+b110011 <
+b11 =
+1>
+b10 5
+b0 8
+b110011 )
+b1 '
+b11 (
+b11 *
+b100000000010 -
+b1000000000000010 +
+b10000 Y
+b10 1
+b10 3
+b1100 Z
+b1000001000000110110011 $
+b1000001000000110110011 R
+b1000 S
+b10 N
+b10 H
+b100 M
+b1 B
+b1 ?
+1X
+1"
 #50000
-0!
+0"
 #55000
-1!
+b10011 <
+b0 =
+1>
+b1 5
+b10011 )
+b0 '
+b0 &
+b0 (
+b0 ,
+b0 *
+b0 -
+b0 +
+b10100 Y
+b0 1
+b0 3
+b10000 Z
+b10011 $
+b10011 R
+b1100 S
+b10 E
+b110011 L
+b11 N
+b0 H
+b1000 M
+b10 B
+b10 ?
+b1 W
+b1 T
+1"
 #60000
-0!
+0"
 #65000
-1!
+b11000 Y
+1>
+b1 5
+b10100 Z
+b10000 S
+b1 E
+b10011 L
+b0 N
+b1100 M
+b11 B
+b0 ?
+b10 W
+b10 T
+1"
 #70000
-0!
+0"
 #75000
-1!
+b11100 Y
+1>
+b1 5
+b11000 Z
+b10100 S
+b10000 M
+b0 B
+b11 W
+b0 T
+1"
 #80000
-0!
+0"
 #85000
-1!
+b100000 Y
+b11100 Z
+b11000 S
+b10100 M
+b0 W
+1"
 #90000
-0!
+0"
 #95000
-1!
+b100100 Y
+b100000 Z
+b11100 S
+b11000 M
+1"
 #100000
-0!
+0"
 #105000
-1!
+b101000 Y
+b100100 Z
+b100000 S
+b11100 M
+1"
 #110000
-0!
+0"
 #115000
-1!
+b101100 Y
+b101000 Z
+b100100 S
+b100000 M
+1"
 #120000
-0!
+0"
